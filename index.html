@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Job portal </title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="form-box">
+        <h1>Student Job Application website</h1>
+        <p>website working successfully</p>
+
+        <form action="submit.php" method="POST" enctype="multipart/form-data">
+
+            <input type="text" name="fullname" placeholder="Full Name" required>
+
+            <input type="email" name="email" placeholder="Email Address" required>
+
+            <input type="text" name="phone" placeholder="Phone Number" required>
+
+            <input type="text" name="school" placeholder="School Name" required>
+
+            <input type="number" name="age" placeholder="Age" required>
+
+            <select name="job" required>
+                <option value="">Select Job Skill</option>
+                <option>Web Developer</option>
+                <option>Graphic Designer</option>
+                <option>Photographer</option>
+                <option>Video Editor</option>
+                <option>Cleaner</option>
+                <option>Teacher</option>
+                <option>Electrician</option>
+                <option>Fashion Designer</option>
+            </select>
+
+            <textarea name="about" placeholder="Tell us about yourself"></textarea>
+
+            <label class="upload-text">Upload Your Picture</label>
+
+            <input type="file" name="photo" required>
+
+            <button type="submit">Apply Now</button>
+
+        </form>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
